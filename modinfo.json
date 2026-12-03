@@ -16,7 +16,7 @@
     {
       "name": "SalJam_Dangerous_Horizons_QOL",
       "author": "SalJam",
-      "version": "1.6",
+      "version": "1.7",
       "week": "242",
       "compatibility": "ALL",
       "description": "Advanced version of workshop scanner and extractor all with increases in stats. 2 new purchaseable endgame workshop suits and backpacks. Advanced versions of oil pump, refiner and mini uranium generator with increased output. Hunter and Farmer traders now trade Enzymes, Dust, Rubys and Cavework scales for exotics. Added raptor talent and recipe to create Uranium rods from uranium waste.",
@@ -29,7 +29,7 @@
     {
       "name": "SalJam_Speeder_Nuclear",
       "author": "SalJam",
-      "version": "1.3",
+      "version": "1.4",
       "week": "242",
       "compatibility": "ALL",
       "description": "The speeder has 18 inventory slots, 3 heavy slots and is much quicker & with better fall protection",
@@ -68,7 +68,7 @@
 	  {
       "name": "SalJam_Chargable_Devices_Advanced",
       "author": "SalJam",
-      "version": "1.2",
+      "version": "1.3",
       "week": "242",
       "compatibility": "ALL",
       "description": "Adds advanced versions of all Lithium Tools, Laser tools and Battery Lights. The batteries are increased to 25K and 15K respectively. Also includes an Advanced Charging Device that increases power from 500 to 1500 for faster recharging.",
@@ -94,7 +94,7 @@
 	   {
       "name": "SalJam_Workshop_Deployables",
       "author": "SalJam",
-      "version": "1.4",
+      "version": "1.5",
       "week": "242",
       "compatibility": "ALL",
       "description": "Adds endgame WorkShop Deployables. A long range Exotic Scanner, advanced Exotic, Red and Uranium extractors that are faster and larger storge. A much larger solar panel and battery. A heater and cooler with larger radius, an ore diluter that increases ore and adds Ruby, Lithium and exotic conversion. Larger refined Oil, Water and Biofuel containers. A workshop map beacon and different sized deep drills.",
